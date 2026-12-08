@@ -58,4 +58,6 @@ privacy policy: https://grecahouse.com/en/privacy-policy
 
 Support: https://grecahouse.com/en/contact
 
+Built by [Mark Gladkov](https://www.linkedin.com/in/markgladkov) at Greca House.
+
 Licence: MIT.
